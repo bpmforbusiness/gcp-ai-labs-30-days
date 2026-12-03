@@ -13,7 +13,7 @@
 |---|---|---|
 | **Gemini CLI** | 04, 20 | AI-assisted coding, vibe-coding apps |
 | **Agent Development Kit (ADK)** | 01, 06, 07, 08, 12, 18 | Build AI agents: RAG, multi-agent, A2A, orchestration |
-| **Cloud Run** | 01, 02, 15 | Serverless deploys: source-based, jobs, GPU |
+| **Cloud Run** | 01, 02, 15, 31 | Serverless deploys: source-based, jobs, GPU, long-running instances |
 | **Vertex AI** | 03, 12, 13 | Agents, RAG evaluation, fine-tuning |
 | **BigQuery** | 05, 17 | MCP servers, graph analytics, agent analytics |
 | **MCP (Model Context Protocol)** | 02, 05, 11 | Build & secure MCP servers on GCP |
@@ -48,7 +48,8 @@
 | 18 | ADK 2 Orchestration: Graph Workflows | ADK 2 | ⬜ | |
 | 19 | Build Long-Running Agents on GCP | ADK, Cloud Run | ⬜ | |
 | 20 | Launch Apps with AI (AI Studio → Cloud Run) | AI Studio, Cloud Run | ⬜ | |
-| 21-30 | *(more coming — extended series)* | | ⬜ | |
+| 21-30 | *(more coming — extended series)* | | ⬜ |
+| 31 | Run Hermes Agent on Cloud Run Instances (Terraform, GCS FUSE state) | Cloud Run Instances | 🚧 | | |
 
 ---
 
@@ -56,7 +57,7 @@
 
 ```
 gcp-ai-labs-30-days/
-├── 01-rag-barista-agent/    ← one folder per lab
+├── 01-rag-barista-agent/    ← one folder per lab (31-* = extended series)
 │   ├── README.md            ← concept + walkthrough
 │   ├── code/                ← code from the lab
 │   └── screenshots/         ← proof of the working build

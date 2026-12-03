@@ -1,0 +1,15 @@
+project_id = "YOUR_PROJECT_ID"
+region     = "us-central1"
+
+# Pin the image. Check https://hub.docker.com/r/nousresearch/hermes-agent/tags
+hermes_image_tag = "v0.23.4"
+
+# Model provider
+model             = "gemini-3.8-flash"
+model_provider    = "gemini"
+model_api_key_env = "GEMINI_API_KEY"
+model_api_key     = "YOUR_API_KEY"
+
+# Optional: Telegram
+# telegram_bot_token = "123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ"
+# telegram_user_id   = "8035936176"
